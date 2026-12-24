@@ -178,7 +178,7 @@ Format for new anti-patterns:
 
 ## Author
 
-**Never Navarro** — AI Engineer & n8n specialist from Montevideo 🇺🇾  
+**Never Navarro** — Full-Stack Developer & n8n specialist from Montevideo 🇺🇾  
 Co-founder [@Suelio](https://github.com/Suelio)  
 → [github.com/mpkripto-code](https://github.com/mpkripto-code)
 
